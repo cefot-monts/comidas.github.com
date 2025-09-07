@@ -1,0 +1,46 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Comidas Regionales</title>
+<!-- TemplateEndEditable -->
+<link href="../estilos/Stylecss.css" rel="stylesheet" type="text/css">
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+
+<body>
+		<div id="container"> 
+        
+	  	  <div id="header">
+            </div>
+            
+          <div id="nav">
+          	<ul>
+            	<li><a href="../admin/incio.html">Inicio</a></li>
+                <li><a href="../admin/menu.html">Menu</a></li>
+                <li><a href="../admin/recervacion.html">Reservaciones</a></li>
+                <li><a href="../admin/receta.html">Recetas</a></li>
+                <li><a href="../admin/pedidos.html">Pedidos</a></li>
+                <li><a href="../admin/horarios.html">Horarios</a></li>
+                <li><a href="../admin/Contacto y ubi.html">contacto y ubicacion</a></li>
+            </ul>
+          </div>
+          
+          <div id="article"><!-- TemplateBeginEditable name="EditRegion4" -->
+            <p>&nbsp;</p>
+          <!-- TemplateEndEditable -->
+          </div>
+          
+          <div id="aside"><!-- TemplateBeginEditable name="EditRegion3" -->
+            <p>EditRegion3</p>
+          <!-- TemplateEndEditable -->
+          </div>
+          
+          <div id="footer">
+          </div>
+          
+		</div>
+</body>
+</html>

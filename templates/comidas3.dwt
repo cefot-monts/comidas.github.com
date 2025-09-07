@@ -1,0 +1,59 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Comidas Regionales</title>
+<!-- TemplateEndEditable -->
+<link href="../estilos/Stylecss.css" rel="stylesheet" type="text/css">
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+
+<body>
+		<div id="container"> 
+        
+	  	  <div id="header">
+            </div>
+            
+          <div id="nav">
+          	<ul>
+            	<li><a href="../admin/incio.html">Inicio</a></li>
+                <li><a href="../admin/menu.html">Menu</a></li>
+                <li><a href="../admin/recervacion.html">Reservaciones</a></li>
+                <li><a href="../admin/receta.html">Recetas</a></li>
+                <li><a href="../admin/pedidos.html">Pedidos</a></li>
+                <li><a href="../admin/horarios.html">Horarios</a></li>
+                <li><a href="../admin/Contacto y ubi.html">contacto y ubicacion</a></li>
+            </ul>
+          </div>
+          
+          <div id="article"><!-- TemplateBeginEditable name="EditRegion4" -->
+            <p><img src="../imagenes/bkg_recetas.jpg" width="670" height="350"></p>
+          <!-- TemplateEndEditable -->
+          </div>
+          
+          <div id="aside"><!-- TemplateBeginEditable name="EditRegion3" -->
+            <ul class="nav">
+            Recetas Por Region:
+      <li><a href="../admin/receta mixt.html">La Mixteca</a></li>
+      <li><a href="../admin/receta valles.html">Valles Centrales</a></li>
+      <li><a href="../admin/receta sur.html">Sierra Sur</a></li>
+      <li><a href="../admin/receta papaloapan.html">Papaloapan</a></li>
+      <li><a href="../admin/receta norte.html">Sierra Norte</a></li>
+      <li><a href="../admin/receta itsmo.html">Itsmo</a></li>
+      <li><a href="../admin/receta costa.html">La Costa</a></li>
+      <li><a href="../admin/receta cañada.html">La Cañada</a></li>
+    </ul>
+            
+            
+          <p><img src="../imagenes/bkg_comiarticle.jpg" width="222" height="157" align="left"></p>
+          <!-- TemplateEndEditable -->
+          </div>
+          
+          <div id="footer">
+          </div>
+          
+		</div>
+</body>
+</html>
